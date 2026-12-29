@@ -18,7 +18,7 @@ public class MemberDataInit {
         return args -> {
             eventPublisher.publish(
                     new MemberJoinedEvent(
-                            new MemberDto(4)
+                            new MemberDto(1)
                     )
             );
         };
