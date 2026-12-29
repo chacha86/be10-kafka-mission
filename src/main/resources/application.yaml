@@ -16,6 +16,10 @@ spring:
     serialization:
       fail-on-empty-beans: false
 
+  docker:
+    compose:
+      file: ./docker/docker-compose.yaml
+
   kafka:
     producer:
       value-serializer: org.springframework.kafka.support.serializer.JacksonJsonSerializer
