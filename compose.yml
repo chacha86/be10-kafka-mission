@@ -1,5 +1,5 @@
 services:
-  redpanda:
+  redpanda: # 경량화 된 카프카
     image: docker.redpanda.com/redpandadata/redpanda:latest
     command:
       - redpanda
