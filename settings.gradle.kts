@@ -1,1 +1,1 @@
-rootProject.name = "back"
+rootProject.name = "be10-kafka-mission"
