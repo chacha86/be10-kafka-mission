@@ -27,6 +27,7 @@ repositories {
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-kafka")
     implementation("org.springframework.boot:spring-boot-starter-webmvc")
+    developmentOnly("org.springframework.boot:spring-boot-docker-compose")
     implementation("org.apache.kafka:kafka-streams")
     compileOnly("org.projectlombok:lombok")
     testCompileOnly("org.projectlombok:lombok")
